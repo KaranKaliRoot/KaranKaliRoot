@@ -1,0 +1,7 @@
+<resources>
+    <style name="Theme.AgentDroidSample" parent="Theme.AppCompat.Light.NoActionBar">
+        <item name="colorPrimary">@color/purple_700</item>
+        <item name="colorAccent">@color/teal_200</item>
+        <item name="android:statusBarColor">@color/purple_700</item>
+    </style>
+</resources>
