@@ -2,7 +2,7 @@
 
 <img src="assets/header.svg" alt="Rudra Bhardwaj | 言葉 — Computer Science • Edge AI • Android Developer" width="100%">
 
-<img src="assets/typing.svg" alt="Kotoba · AKARI-1.5B · InkTwin · AgentDroid · Offline object detection · Native Android · 80+ Python projects" width="100%">
+<img src="assets/typing.svg" alt="Kotoba · AKARI-1.5B · InkTwin · Offline object detection · Native Android · 80+ Python projects" width="100%">
 
 ![Profile Views](https://komarev.com/ghpvc/?username=KaranKaliRoot&color=f4a7b9&style=flat-square&label=Profile+Views)
 ![Followers](https://img.shields.io/github/followers/KaranKaliRoot?style=flat-square&color=f4a7b9&labelColor=1b2044&label=Followers)
@@ -21,14 +21,13 @@ const rudra = {
   philosophy: "一期一会 (Ichigo Ichie) · 継続は力なり (Continuity is Strength)",
   stack: [
     "Python", "Kotlin", "Jetpack Compose", "C++/NCNN",
-    "Room / SQLite", "JavaScript", "Node.js", "HTML", "Linux", "Termux"
+    "Room / SQLite", "JavaScript", "HTML", "Linux", "Termux"
   ],
   launchedProjects: [
     "Kotoba (言葉) — Offline JLPT N5–N1 Android App",
     "AKARI-1.5B — Custom AI Model That Teaches Japanese",
     "Vision-V4 — 30 FPS Real-Time Android Object Detection",
     "InkTwin — Android App That Turns Typed Text Into Your Own Handwriting",
-    "AgentDroid — MCP Server & Headless Android Runtime for AI Coding Agents",
     "80+ Independent Python Projects"
   ],
   humanLanguages: ["English", "Hindi", "日本語 (JLPT N4)"],
@@ -115,23 +114,6 @@ An Android application that turns computerized text into the user's own handwrit
 
 <div align="center">
 
-<a href="https://github.com/KaranKaliRoot/AgentDroid"><img src="assets/card-agentdroid.svg" alt="AgentDroid — MCP Server for Headless Android UI Testing" width="100%"></a>
-
-</div>
-
-A headless JVM Android runtime plus an **MCP server** that lets AI coding agents inspect Jetpack Compose UI trees, perform UI actions, capture crashes and logs, and generate Markdown test reports, all without an Android emulator.
-
-| Layer | Technology & Mechanics |
-| :--- | :--- |
-| **MCP Server** | Node.js (ESM), `@modelcontextprotocol/sdk`, stdio transport, 10+ agent tools |
-| **Runtime Daemon** | Gradle-driven Robolectric + Compose UI tests in a headless JVM, with a local HTTP bridge |
-| **Agent Actions** | UI tree snapshots, click, type, scroll, back, time control, crash & log capture |
-| **Reporting & Testing** | Auto-generated Markdown test reports, end-to-end test (login → crash → report) |
-
-[💻 Source Code (`KaranKaliRoot/AgentDroid`)](https://github.com/KaranKaliRoot/AgentDroid)
-
-<div align="center">
-
 <img src="assets/divider.svg" alt="" width="100%">
 
 <img src="assets/sec-tech.svg" alt="Tech Stack | 技術スタック" width="100%">
@@ -142,7 +124,7 @@ A headless JVM Android runtime plus an **MCP server** that lets AI coding agents
 
 **Android, Backend & Systems | システム・基盤**
 
-[![Infra](https://skillicons.dev/icons?i=androidstudio,gradle,nodejs,sqlite,linux,cmake,git,github&theme=dark)](https://github.com/KaranKaliRoot)
+[![Infra](https://skillicons.dev/icons?i=androidstudio,gradle,sqlite,linux,cmake,git,github&theme=dark)](https://github.com/KaranKaliRoot)
 
 **Mobile & Edge AI Frameworks | フレームワーク・AI**
 
@@ -153,8 +135,6 @@ A headless JVM Android runtime plus an **MCP server** that lets AI coding agents
 ![NCNN](https://img.shields.io/badge/NCNN-0f172a?style=for-the-badge&labelColor=0f172a&color=7dd3fc)
 ![llama.cpp](https://img.shields.io/badge/llama.cpp-0f172a?style=for-the-badge&labelColor=0f172a&color=7dd3fc)
 ![Termux](https://img.shields.io/badge/Termux-0f172a?style=for-the-badge&labelColor=0f172a&color=7dd3fc)
-![Robolectric](https://img.shields.io/badge/Robolectric-0f172a?style=for-the-badge&labelColor=0f172a&color=7dd3fc)
-![MCP](https://img.shields.io/badge/MCP-0f172a?style=for-the-badge&labelColor=0f172a&color=7dd3fc)
 
 <img src="assets/divider.svg" alt="" width="100%">
 
